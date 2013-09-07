@@ -26,3 +26,14 @@ For example, [when `friends` are requested](/smiley/steamapi/blob/master/steamap
  4. Return the finalised list.
 
 For a list of about 70 friends ([mine](/smiley)), this takes only 2-3 seconds instead of about **50**, because only **2** user queries are performed instead of **70**.
+
+For cases where pre-caching is not necessary, like traversing a network of friends without resolving their details (only using their unique IDs), it can be disabled:
+```python
+>>> con = APIConnection() # get the active connection (Singleton)
+>>> con.precaching = False
+```
+
+You can also disable it on-start:
+```python
+>>> APIConnection(api_key="ABCDEFGHIJKLMNOPQRSTUVWXYZ", settings={'precaching': False})
+```
