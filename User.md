@@ -22,9 +22,9 @@ A URL to the user's full-sized (184px right now) profile avatar.
 A URL to the user's medium-sized (64px) profile avatar.
 
 #### `badges` <sup>[lazy](Lazy Properties) • [cached](/smiley/steamapi/wiki/Caching)</sup>
-***Type: <font color="#458">list</font> of <font color="#458">SteamUserBadge</font>***
+***Type: <font color="#458">list</font> of <font color="#458">[SteamUserBadge](User#steamuserbadge)</font>***
 
-A list of badges the user achieved, represented as `SteamUserBadge` objects.
+A list of badges the user achieved, represented as [`SteamUserBadge`](User#steamuserbadge) objects.
 
 #### `country_code` <sup>[lazy](Lazy Properties) • [cached](/smiley/steamapi/wiki/Caching)</sup>
 ***Type: <font color="#458">str</font>***
@@ -37,9 +37,9 @@ A ISO 3166 country code representing the user's selected country.
 The game this user is currently playing, if applicable, represented as a [`SteamApp`](App#steamapp) object. Returns *None* if the user isn't in-game.
 
 #### `friends` <sup>[lazy](Lazy Properties) • [cached](/smiley/steamapi/wiki/Caching)</sup>
-***Type: <font color="#458">list</font> of <font color="#458">SteamUser</font>***
+***Type: <font color="#458">list</font> of <font color="#458">[SteamUser](User#steamuser)</font>***
 
-A Pythonic list of the user's friends, represented as individual `SteamUser` objects. If [pre-caching](Caching#pre-caching) is enabled, we pre-cache the user summaries (names, real names, avatars, etc.).
+A Pythonic list of the user's friends, represented as individual [`SteamUser`](User#steamuser) objects. If [pre-caching](Caching#pre-caching) is enabled, we pre-cache the user summaries (names, real names, avatars, etc.).
 
 #### `games` <sup>[lazy](Lazy Properties) • [cached](/smiley/steamapi/wiki/Caching)</sup>
 ***Type: <font color="#458">list</font> of <font color="#458">[SteamApp](App#steamapp)</font>***
@@ -117,7 +117,7 @@ When this user was registered.
 The user's current experience count.
 
 ## SteamUserBadge
-An object used to represent badges unlocked by a user. Usually obtained from `SteamUser.badges`. This object is **fully-initialised** and does not have any lazy properties.
+An object used to represent badges unlocked by a user. Usually obtained from [`SteamUser.badges`](User#badges-lazy--cached). This object is **fully-initialised** and does not have any lazy properties.
 
 ### Methods
 #### `SteamUserBadge(self, badge_id, level, completion_time, xp, scarcity, appid=None)`
