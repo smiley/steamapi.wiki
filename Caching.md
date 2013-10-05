@@ -2,7 +2,7 @@ All `SteamObject`-type objects returned via the API use a form of **caching** fo
 
 Some properties aren't likely to change throughout the object's life, like names. Those properties are cached indefinitely, until the object's deletion. (Not on the disk)
 
-Other properties have tuned-caching, based on how likely they are to change. A user's friends list, for example, is cached for 30 minutes, because it's unlikely that it will change in under 30 minutes. (And even if it does,
+Other properties have tuned-caching, based on how likely they are to change. A user's friends list, for example, is cached for 30 minutes, because it's unlikely that it will change in under 30 minutes.
 
 ## Cache invalidation
 Cache objects are checked every time a property is requested. If they expired, a new request will be made. You can **invalidate** a property's cache *manually*, by deleting its key from the associated `_cache`:
