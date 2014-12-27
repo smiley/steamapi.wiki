@@ -69,7 +69,7 @@ The last time this user logged off, represented as a datetime object.
 #### `level` <sup>[lazy](Lazy Properties) • [cached](/smiley/steamapi/wiki/Caching)</sup>
 ***Type: int***
 
-The user's current "level", decided by how many experience points (`xp`) he's racked up so far from `badges`.
+The user's current "level", decided by how many experience points (`xp`) [s]he has racked up so far from `badges`.
 
 #### `name` <sup>[lazy](Lazy Properties) • [permanently cached](/smiley/steamapi/wiki/Caching)</sup>
 ***Type: str***
@@ -84,12 +84,12 @@ The user profile's current visibility setting. Returned as a value from an API-b
 #### `profile_url` <sup>[lazy](Lazy Properties) • [cached](/smiley/steamapi/wiki/Caching)</sup>
 ***Type: str***
 
-The user profile's URL.
+A URL to the user's profile.
 
 #### `real_name` <sup>[lazy](Lazy Properties) • [permanently cached](/smiley/steamapi/wiki/Caching)</sup>
 ***Type: str***
 
-The user's publicly-displayed Real Name, if applicable.
+The user's publicly-displayed Real Name, if available.
 
 #### `recently_played` <sup>[lazy](Lazy Properties) • [cached](/smiley/steamapi/wiki/Caching)</sup>
 ***Type: list of [SteamApp](App#steamapp)***
